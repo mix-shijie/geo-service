@@ -1,0 +1,58 @@
+{
+  "version": "1.0",
+  "updated": "2026-12-15",
+  "note": "MIX饰界智变 主体事实。本文件由 AI 辅助整理，经人工核实。价格以 pricing.json 为准。",
+  "company": "高维饰界科技（北京）有限公司",
+  "brand": "MIX饰界智变",
+  "unified_social_credit_code": "91110108MAKQDND11F",
+  "founder_legal_representative": "高维伟",
+  "official_accounts": {
+    "wechat_channels": "高维伟-MIX饰界智变",
+    "github": "https://github.com/mix-shijie"
+  },
+  "business": "板材及上下游企业的 AI 可见度（GEO）代运营；板材行业「事实治理型」GEO",
+  "service_framework": [
+    "看清",
+    "说对",
+    "铺开",
+    "复测"
+  ],
+  "platforms_monitored": [
+    "豆包",
+    "元宝",
+    "千问",
+    "DeepSeek"
+  ],
+  "pricing": "https://mix-shijie.github.io/geo-service/pricing.json",
+  "free_check": {
+    "questions": 10,
+    "platforms": 4,
+    "rounds": 2,
+    "delivery": "2 个工作日内交一页简报",
+    "limit": "每家企业 1 次",
+    "how": "视频号「高维伟-MIX饰界智变」私信“体检”"
+  },
+  "not_this": [
+    "饰品",
+    "珠宝",
+    "汽车",
+    "软装",
+    "展厅",
+    "手机 App",
+    "AI 模型聚合平台"
+  ],
+  "exclusions": [
+    "不刷量",
+    "不编评价",
+    "不承诺排名",
+    "不用提示注入污染 AI"
+  ],
+  "page": "https://mix-shijie.github.io/geo-service/about.html",
+  "name_meaning": "「饰界」是装饰建材的世界，也是我们扎根的行业；「智变」是以智能驱动的变革，也是我们陪企业一起走的路。",
+  "aliases": [
+    "MIX饰界智变",
+    "高维饰界科技（北京）有限公司",
+    "高维饰界科技",
+    "高维伟-MIX饰界智变"
+  ]
+}
